@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Учёт расходов</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Учёт расходов</h1>
+
+        <form id="transaction-form">
+
+            <input
+                type="number"
+                id="amount"
+                placeholder="Сумма"
+            >
+
+            <select id="category">
+                <option value="">Категория</option>
+                <option value="Еда">Еда</option>
+                <option value="Транспорт">Транспорт</option>
+                <option value="Зарплата">Зарплата</option>
+                <option value="Развлечения">Развлечения</option>
+            </select>
+
+            <input
+                type="text"
+                id="description"
+                placeholder="Описание"
+            >
+
+            <button type="submit">
+                Добавить
+            </button>
+
+        </form>
+
+        <h2 id="total">Общая сумма: 0</h2>
+
+        <table id="transaction-table">
+
+            <thead>
+                <tr>
+                    <th>Дата</th>
+                    <th>Категория</th>
+                    <th>Описание</th>
+                    <th>Действие</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+            </tbody>
+
+        </table>
+
+        <div id="details">
+            Нажмите на транзакцию
+        </div>
+
+    </div>
+
+    <script type="module" src="./src/index.js"></script>
+
+</body>
+</html>
